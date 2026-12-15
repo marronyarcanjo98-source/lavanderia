@@ -1,0 +1,195 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef3fa;
+  color: #172b4d;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #06264b;
+  color: white;
+  padding: 25px 15px;
+  flex-shrink: 0;
+}
+
+.sidebar h1 {
+  font-size: 25px;
+}
+
+.sidebar p {
+  color: #c8d9ef;
+  font-style: italic;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 45px;
+}
+
+.sidebar a {
+  color: white;
+  text-decoration: none;
+  padding: 14px;
+  border-radius: 8px;
+}
+
+.sidebar a:hover {
+  background: #1685ed;
+}
+
+.conteudo {
+  flex: 1;
+  padding: 30px;
+  min-width: 0;
+}
+
+header {
+  margin-bottom: 25px;
+}
+
+header h1 {
+  color: #06264b;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.card {
+  padding: 22px;
+  border-radius: 12px;
+  color: white;
+  box-shadow: 0 3px 10px #0002;
+}
+
+.card strong {
+  font-size: 27px;
+}
+
+.azul {
+  background: #0875e1;
+}
+
+.verde {
+  background: #08a66a;
+}
+
+.laranja {
+  background: #f5a21b;
+}
+
+.painel {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  margin-bottom: 22px;
+  box-shadow: 0 3px 12px #0001;
+}
+
+.painel h2 {
+  color: #073363;
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd6e5;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+button {
+  padding: 13px;
+  background: #0875e1;
+  color: white;
+  border: 0;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.tabela {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+th, td {
+  padding: 13px;
+  border-bottom: 1px solid #e3e9f1;
+  text-align: left;
+}
+
+th {
+  background: #edf4fc;
+}
+
+.excluir {
+  background: #e53935;
+  padding: 9px;
+}
+
+@media (max-width: 750px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+
+  .conteudo {
+    padding: 15px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+.imagem-lavanderia {
+  width: 100%;
+  max-width: 500px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin: 15px 0;
+}
